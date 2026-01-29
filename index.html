@@ -347,34 +347,28 @@
           </div>
         </div>
 
-        <form action="https://formsubmit.co/munavarkappat@gmail.com" method="POST" class="php-email-form"
-          data-aos="fade-up" data-aos-delay="300" id="contact-form">
-          <!-- FormSubmit.co Configuration -->
-          <input type="hidden" name="_subject" value="New Contact from Portfolio Website!">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_next" value="https://munavvar.github.io/thank-you.html">
-          <!-- Honeypot for spam protection -->
-          <input type="text" name="_honey" style="display:none">
+        <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" data-aos="fade-up"
+          data-aos-delay="300">
+          <input type="hidden" name="access_key" value="bf251b9c-69d2-430c-bd8c-75c28bb6d0d4">
 
           <div class="row gy-4">
 
             <div class="col-md-6">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required="" id="contact-name">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" required id="contact-name">
             </div>
 
             <div class="col-md-6 ">
-              <input type="email" class="form-control" name="email" placeholder="Your Email" required=""
+              <input type="email" class="form-control" name="email" placeholder="Your Email" required
                 id="contact-email">
             </div>
 
             <div class="col-md-12">
-              <input type="text" class="form-control" name="subject" placeholder="Subject" required=""
+              <input type="text" class="form-control" name="subject" placeholder="Subject" required
                 id="contact-subject">
             </div>
 
             <div class="col-md-12">
-              <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""
+              <textarea class="form-control" name="message" rows="6" placeholder="Message" required
                 id="contact-message"></textarea>
             </div>
 
@@ -422,7 +416,7 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
+
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
