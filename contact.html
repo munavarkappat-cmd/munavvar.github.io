@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Contact - Muhammed Munavvar K</title>
+  <meta name="description"
+    content="Contact Muhammed Munavvar K - Get in touch for collaborations, opportunities, or to connect.">
+  <meta name="keywords" content="Contact, Muhammed Munavvar, Email, Phone, Kerala">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <style>
+    /* Custom validation styles */
+    .form-control.is-invalid {
+      border-color: #dc3545;
+      box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+    }
+
+    .form-control.is-valid {
+      border-color: #28a745;
+      box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+    }
+
+    .invalid-feedback {
+      display: none;
+      color: #dc3545;
+      font-size: 0.875rem;
+      margin-top: 0.25rem;
+    }
+
+    .form-control.is-invalid~.invalid-feedback {
+      display: block;
+    }
+  </style>
+</head>
+
+<body class="contact-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename">Munavvar</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="services.html">Interests</a></li>
+          <li><a href="portfolio.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background" data-aos="fade">
+      <div class="container position-relative">
+        <h1>Contact Me</h1>
+        <p>Let's connect! Feel free to reach out for collaborations, opportunities, or just to say hello.</p>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Contact</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="info-wrap" data-aos="fade-up" data-aos-delay="200">
+          <div class="row gy-5">
+
+            <div class="col-lg-4">
+              <div class="info-item d-flex align-items-center">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Location</h3>
+                  <p>Padinhattummuri</p>
+                  <p>Malappuram, Kerala - 676506</p>
+                  <p>India</p>
+                </div>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="col-lg-4">
+              <div class="info-item d-flex align-items-center">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Call Me</h3>
+                  <p>+91 9072011017</p>
+                  <p class="text-muted small">Available Mon-Sat, 9AM-6PM IST</p>
+                </div>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="col-lg-4">
+              <div class="info-item d-flex align-items-center">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email Me</h3>
+                  <p><a href="mailto:munavarkappat@gmail.com">munavarkappat@gmail.com</a></p>
+                  <p class="text-muted small">I'll respond within 24 hours</p>
+                </div>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+        </div>
+
+        <!-- Contact Form with EmailJS Integration -->
+        <form id="contact-form" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
+          <div class="row gy-4">
+
+            <div class="col-md-6">
+              <label for="name" class="form-label">Your Name *</label>
+              <input type="text" name="from_name" class="form-control" id="name" placeholder="Enter your full name"
+                required minlength="2">
+              <div class="invalid-feedback">Please enter your name (at least 2 characters).</div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="email" class="form-label">Your Email *</label>
+              <input type="email" class="form-control" name="from_email" id="email"
+                placeholder="Enter your email address" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+
+            <div class="col-md-12">
+              <label for="subject" class="form-label">Subject *</label>
+              <input type="text" class="form-control" name="subject" id="subject" placeholder="What is this regarding?"
+                required minlength="5">
+              <div class="invalid-feedback">Please enter a subject (at least 5 characters).</div>
+            </div>
+
+            <div class="col-md-12">
+              <label for="message" class="form-label">Message *</label>
+              <textarea class="form-control" name="message" id="message" rows="6"
+                placeholder="Write your message here..." required minlength="20"></textarea>
+              <div class="invalid-feedback">Please enter a message (at least 20 characters).</div>
+            </div>
+
+            <div class="col-md-12 text-center">
+              <div class="loading">Sending your message...</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Thank you! Your message has been sent successfully. I'll get back to you soon!
+              </div>
+
+              <button type="submit" id="submit-btn">
+                <i class="bi bi-send me-2"></i>Send Message
+              </button>
+            </div>
+
+          </div>
+        </form><!-- End Contact Form -->
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+    <!-- Social Links Section -->
+    <section id="social" class="services section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Connect With Me</h2>
+        <p>Find me on these platforms</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4 justify-content-center">
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative text-center">
+              <div class="icon">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <h3>Email</h3>
+              <p><a href="mailto:munavarkappat@gmail.com">munavarkappat@gmail.com</a></p>
+            </div>
+          </div><!-- End Item -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative text-center">
+              <div class="icon">
+                <i class="bi bi-github"></i>
+              </div>
+              <h3>GitHub</h3>
+              <p><a href="https://github.com/munavarkappat-cmd" target="_blank">Visit Profile</a></p>
+            </div>
+          </div><!-- End Item -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative text-center">
+              <div class="icon">
+                <i class="bi bi-linkedin"></i>
+              </div>
+              <h3>LinkedIn</h3>
+              <p><a href="https://www.linkedin.com/in/muhammed-munavvar-k-383162285" target="_blank">Connect</a></p>
+            </div>
+          </div><!-- End Item -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative text-center">
+              <div class="icon">
+                <i class="bi bi-instagram"></i>=
+              </div>
+              <h3>Instagram</h3>
+              <p><a href="https://www.instagram.com/mnvvv.r" target="_blank">Follow</a></p>
+            </div>
+          </div><!-- End Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Social Links Section -->
+
+  </main>
+
+  <footer id="footer" class="footer accent-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>2024</span> <strong class="px-1 sitename">Muhammed Munavvar K</strong> <span>All Rights
+            Reserved</span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="mailto:munavarkappat@gmail.com" title="Email"><i class="bi bi-envelope-fill"></i></a>
+        <a href="https://github.com/munavarkappat-cmd" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/muhammed-munavvar-k-383162285" target="_blank" title="LinkedIn"><i
+            class="bi bi-linkedin"></i></a>
+        <a href="https://www.instagram.com/mnvvv.r" target="_blank" title="Instagram"><i
+            class="bi bi-instagram"></i></a>
+      </div>
+      <div class="credits">
+        Designed with ❤️ by Muhammed Munavvar K
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Custom Form Validation and EmailJS -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Initialize EmailJS with your public key
+      emailjs.init('s_TtcdZUHf6TmsT5e'); // EmailJS public key
+
+      const form = document.getElementById('contact-form');
+      const inputs = form.querySelectorAll('input:not([type="hidden"]), textarea');
+
+      // Real-time validation
+      inputs.forEach(input => {
+        input.addEventListener('blur', function () {
+          validateField(this);
+        });
+
+        input.addEventListener('input', function () {
+          if (this.classList.contains('is-invalid')) {
+            validateField(this);
+          }
+        });
+      });
+
+      // Validate individual field
+      function validateField(field) {
+        let isValid = true;
+
+        // Check required
+        if (field.hasAttribute('required') && !field.value.trim()) {
+          isValid = false;
+        }
+
+        // Check minlength
+        if (field.hasAttribute('minlength')) {
+          const minLength = parseInt(field.getAttribute('minlength'));
+          if (field.value.trim().length < minLength) {
+            isValid = false;
+          }
+        }
+
+        // Check email format
+        if (field.type === 'email' && field.value.trim()) {
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(field.value.trim())) {
+            isValid = false;
+          }
+        }
+
+        if (isValid) {
+          field.classList.remove('is-invalid');
+          field.classList.add('is-valid');
+        } else {
+          field.classList.remove('is-valid');
+          field.classList.add('is-invalid');
+        }
+
+        return isValid;
+      }
+
+      // Form submission with EmailJS
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        let isFormValid = true;
+
+        inputs.forEach(input => {
+          if (!validateField(input)) {
+            isFormValid = false;
+          }
+        });
+
+        if (isFormValid) {
+          // Show loading
+          form.querySelector('.loading').style.display = 'block';
+          form.querySelector('.error-message').style.display = 'none';
+          form.querySelector('.sent-message').style.display = 'none';
+
+          // Send email using EmailJS
+          emailjs.sendForm('service_a370x2s', 'template_5i40gtb', form)
+            .then(function () {
+              form.querySelector('.loading').style.display = 'none';
+              form.querySelector('.sent-message').style.display = 'block';
+              form.reset();
+              inputs.forEach(input => {
+                input.classList.remove('is-valid', 'is-invalid');
+              });
+            }, function (error) {
+              form.querySelector('.loading').style.display = 'none';
+              form.querySelector('.error-message').textContent = 'Failed to send message. Please try again or email directly.';
+              form.querySelector('.error-message').style.display = 'block';
+              console.log('EmailJS Error:', error);
+            });
+        }
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
